@@ -11,6 +11,8 @@ should print the nodejs version installed.
 * code is written to js files
 * Include a module
     const MODULE = require([module name]);
+* Export a module:
+    module.exports = [var/const/...];
 
 * nodejs modules:
     * http, https
