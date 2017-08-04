@@ -6,3 +6,13 @@
     node --version
 should print the nodejs version installed.
 
+# First steps
+
+* code is written to js files
+* Include a module
+    const MODULE = require([module name]);
+
+* nodejs modules:
+    * http, https
+    * fs, os, net, path, url, ...
+    * ...
